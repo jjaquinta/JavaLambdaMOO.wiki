@@ -4,4 +4,4 @@ Since it is based on LambdaMOO design, it's not proprietary so I'm posing the co
 
 Since this is based, as closely as possible, on the original LambdaMOO design, this does count as a "derivative work" and is subject to all the legal limitations that requires.
 
-* [Java LambdaMOO's Programmer's Manual](Java LambdaMOO's Programmer's Manual)
+* [Java LambdaMOO's Programmer's Manual](Java LambdaMOOs Programmers Manual)
