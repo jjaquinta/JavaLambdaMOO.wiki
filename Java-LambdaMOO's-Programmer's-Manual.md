@@ -50,7 +50,7 @@ aka Haakon aka Lambda.
       * [Operations on Lists](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_45.html#SEC20)
     * [Manipulating Objects](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_46.html#SEC20)
       * [Fundamental Operations on Objects](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_47.html#SEC20)
-      * [Object Movement](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_48.html#SEC20)
+      * [Object Movement](ObjectMovement)
       * [Operations on Properties](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_49.html#SEC20)
       * [Operations on Verbs](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_50.html#SEC20)
       * [Operations on Player Objects](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_51.html#SEC20)
