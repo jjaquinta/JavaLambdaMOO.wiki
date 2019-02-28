@@ -56,6 +56,7 @@ aka Haakon aka Lambda.
       * [Operations on Player Objects](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_51.html#SEC20)
     * [Operations on Network Connections](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_52.html#SEC20)
     * [Operations Involving Times and Dates](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_53.html#SEC20)
+    * [Operations for Fuzzy Matching](Fuzzy Matching)
     * [MOO-Code Evaluation and Task Manipulation](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_54.html#SEC20)
   * [Administrative Operations](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_55.html#SEC20)
 * [Server Commands and Database Assumptions](https://tecfa.unige.ch/guides/MOO/ProgMan/ProgrammersManual_56.html#SEC20)
