@@ -44,7 +44,7 @@ The result is a list of match maps. There will be no more than _limit_ values re
 
 ## <a name="match_verb"></a>Function: map match_verb (str word, obj object)
 
-This does a fuzzy match of _word_ against the verbs defined _object_ or any of its parents. Spaces in a verb's name are taken to denote aliases, and a `*` is a prefix match, as described above.
+This does a fuzzy match of _word_ against the verbs defined _object_ or any of its parents. Spaces in a verb's name are taken to denote aliases, and a `*` is a prefix match, as described above. Verbs with a profile of dobj=this, prep=none, iobj=this are ignored.
 
 The result is a match map of the highest confidence match of the elements considered for the object.
 
