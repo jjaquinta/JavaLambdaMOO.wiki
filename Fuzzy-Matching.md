@@ -1,6 +1,6 @@
 Many match functions return a _map_ containing details of a match that has occurred. They all contain the same values, detailed here.
 
-_confidence_ is a number value, from 0 to 1. The higher the value, the more confident the match. So a value of 0 means it does not match at all. A value of 1 means it is a perfect match. 
+_confidence_ is a number value, from 0 to 5. The lower the value, the more confident the match. So a value of 5 means it does not match at all. A value of 0 means it is a perfect match. 
 
 _matchedWord_ string. Is the value to which the match relates. I.e. what it was calculated against.
 
